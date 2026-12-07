@@ -33,7 +33,7 @@ sarang = {
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ RESONIQ
+### RESONIQ
 **Multi-Tenant AI Customer Operations Copilot**
 
 Grounding support replies in policy retrieval, order context, and structured tool-calling actions with human approval.
