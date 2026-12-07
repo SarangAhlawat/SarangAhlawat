@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00E5A0&center=true&vCenter=true&width=640&lines=I+don't+just+call+a+model.+I+build+the+system+around+it.;RAG+%C2%B7+FAISS+%C2%B7+Qdrant+%C2%B7+LangChain+%C2%B7+Async+FastAPI;B.Tech+AI+%26+ML+(2027)+%C2%B7+Shipping+End-to-End+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00E5A0&center=true&vCenter=true&width=640&lines=_I+don't+just+call+a+model.+_I+build+the+system+around+it.;RAG+%C2%B7+FAISS+%C2%B7+Qdrant+%C2%B7+LangChain+%C2%B7+Async+FastAPI;_B.Tech+AI+%26+ML+(2027)+%C2%B7+Shipping+End-to-End+Products)](https://git.io/typing-svg)
 
 </div>
 
